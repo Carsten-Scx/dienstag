@@ -1,0 +1,7 @@
+// aufgabe 1
+{
+  "name": "Alex",
+  "age": 28,
+  "email": "alex@example.com",
+  "isActive": true
+}
